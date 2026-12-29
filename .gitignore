@@ -1,0 +1,17 @@
+# 本地私有敏感词表（privacy_audit.py --patterns 用），绝不入库
+*.private.txt
+patterns.local.json
+private-patterns.*
+
+# 本地生成的清单与临时产物
+my-manifest.json
+*.local.json
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+
+# 产物副本目录（交付物本体不进方法仓库）
+dist/
+out/

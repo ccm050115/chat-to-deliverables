@@ -1,0 +1,17 @@
+{
+  "root": ".",
+  "rules": [
+    {"type": "exists", "name": "能力定义", "path": "SKILL.md"},
+    {"type": "exists", "name": "许可", "path": "LICENSE"},
+    {"type": "exists", "name": "贡献指南", "path": "CONTRIBUTING.md"},
+    {"type": "contains", "name": "不变量入能力定义", "path": "SKILL.md", "text": "9 条不变量"},
+    {"type": "contains", "name": "闸门入能力定义", "path": "SKILL.md", "text": "D1–D12"},
+    {"type": "contains", "name": "脱敏说明", "path": "README.md", "text": "关于脱敏"},
+    {"type": "forbid", "name": "能力定义无占位符", "path": "SKILL.md", "text": "TODO"},
+    {"type": "count", "name": "阶段轨迹阶段数", "path": "methodology/02-trajectory.md", "text": "## P", "min": 10, "max": 10},
+    {"type": "linecount", "name": "决策表非空", "path": "methodology/03-decision-table.md", "min": 20},
+    {"type": "count", "name": "配对样本条数", "path": "methodology/04-examples.md", "text": "[指令]", "min": 10, "max": 10},
+    {"type": "dir", "name": "模板齐备", "path": "templates", "min_files": 5},
+    {"type": "dir", "name": "脚本齐备", "path": "scripts", "min_files": 2}
+  ]
+}
